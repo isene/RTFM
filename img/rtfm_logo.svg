@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0453a"/>
+      <stop offset="100%" stop-color="#9b1c1c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <path d="M74,58 H106 L116,70 H180 Q188,70 188,78 V150 Q188,158 180,158 H76 Q68,158 68,150 V64 Q68,58 74,58 Z" fill="#9b1c1c"/>
+  <rect x="82" y="76" width="92" height="50" rx="3" fill="#f4ead8"/>
+  <rect x="92" y="84" width="48" height="4" rx="2" fill="#888"/>
+  <path d="M60,98 Q60,92 66,92 H190 Q196,92 196,98 L188,152 Q187,158 181,158 H75 Q69,158 68,152 Z" fill="url(#ring)"/>
+  <text x="128" y="210" font-family="monospace" font-size="24" font-weight="bold" fill="url(#ring)" text-anchor="middle" letter-spacing="3">rtfm</text>
+  <text x="128" y="228" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">terminal file manager</text>
+</svg>
